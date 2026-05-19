@@ -1,0 +1,24 @@
+cat > .gitignore <<'EOF'
+# Simulation outputs
+sim_build/
+__pycache__/
+*.vcd
+*.fst
+*.gtkw
+results.xml
+
+# Python
+.venv/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Build artifacts
+build/
+dist/
+EOF
