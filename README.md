@@ -4,7 +4,7 @@ Experimental SPI ingress/egress subsystem for ASIC projects.
 
 This repository contains a full-duplex SPI Mode 0 control wrapper that crosses between an externally supplied SPI clock domain and an internal chip clock domain using a small register-based CDC FIFO, then buffers traffic through SRAM-macro-backed FIFOs. The design was originally developed during the [`microTheia`](https://github.com/dolphin-530/microTheia) ASIC project as an alternative SPI/control path.
 
-This subsystem was **not used in the final microTheia tapeout path**. It is preserved here as a standalone design exploration and verification artifact for SPI streaming, CDC, SRAM-backed buffering, and ASIC-oriented interface design.
+This subsystem was **not used in the final microTheia tapeout path** because it uses the SCLK signal as a true clock, and thus would necessitate characterizing a second clock tree, a challenge we decided to avoid for our first tapeout. It is preserved here as a standalone design exploration and verification artifact for SPI streaming, CDC, SRAM-backed buffering, and ASIC-oriented interface design.
 
 ## Design Goals
 
