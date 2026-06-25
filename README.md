@@ -280,13 +280,6 @@ Experimental / archived design exploration.
 
 This code is intended to document and preserve a serious design path that was evaluated during ASIC development. It should be reviewed and re-verified before reuse in a production ASIC flow.
 
-Known cleanup items:
-
-- add a standalone cocotb Makefile,
-- include or remove the external `util.test_logging` dependency,
-- add a top-level `LICENSE` file matching the SPDX headers,
-- optionally reformat long SystemVerilog lines for easier review.
-
 ## License
 
 Source files in this repository currently use the SPDX identifier:
